@@ -1,5 +1,5 @@
 Welcome to the test-github wiki!
 
-** bold **
+**bold**
 
-_ italic _
+_italic_
